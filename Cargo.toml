@@ -1,0 +1,29 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/zero-core",
+    "crates/zero-concurrency",
+    "crates/zero-ext-abi",
+    "crates/zero-simd",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Phong Vo <phong.vo@zerouniverse.io>", "ZeroUniverse Team"]
+license = "MIT"
+repository = "https://github.com/kzxl/ZeroCore-rs"
+categories = ["no-std", "concurrency", "embedded", "hardware-support"]
+
+[workspace.dependencies]
+zero-core = { path = "crates/zero-core", default-features = false }
+zero-concurrency = { path = "crates/zero-concurrency", default-features = false }
+zero-ext-abi = { path = "crates/zero-ext-abi", default-features = false }
+zero-simd = { path = "crates/zero-simd", default-features = false }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = 0
