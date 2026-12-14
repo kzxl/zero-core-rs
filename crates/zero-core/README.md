@@ -13,7 +13,7 @@ Deterministic `#![no_std]` foundation primitives for the ZeroRust ecosystem.
 
 ```toml
 [dependencies]
-zero-core = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0" }
+zero-core = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0" }
 ```
 
 Add `default-features = false` for bare-metal `#![no_std]` targets.

@@ -14,5 +14,5 @@ Hardware-intrinsic SIMD microkernels, fast math, activations, normalization, RoP
 
 ```toml
 [dependencies]
-zero-simd = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0" }
+zero-simd = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0" }
 ```

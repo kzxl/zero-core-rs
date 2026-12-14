@@ -25,10 +25,10 @@ Add only the crate(s) you need in `Cargo.toml`:
 
 ```toml
 [dependencies]
-zero-core = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0" }
-zero-concurrency = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0" }
-zero-simd = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0" }
-zero-ext-abi = { git = "https://github.com/kzxl/ZeroCore-rs.git", tag = "v0.1.0", default-features = false, features = ["loader"] }
+zero-core = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0" }
+zero-concurrency = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0" }
+zero-simd = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0" }
+zero-ext-abi = { git = "https://github.com/kzxl/zero-core-rs.git", tag = "v0.1.0", default-features = false, features = ["loader"] }
 ```
 
 ---
